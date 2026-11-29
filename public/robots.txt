@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://forgetalent.top/sitemap.xml
+Sitemap: https://forgetalent.site/sitemap.xml

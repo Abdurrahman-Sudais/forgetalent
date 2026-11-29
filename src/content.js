@@ -5,8 +5,8 @@ const site = {
   slug: 'forgetalent',
   tagline: 'Build stronger teams through skills intelligence.',
   about: 'ForgeTalent is a proposed recruitment and workforce intelligence platform that helps organisations understand candidate skills, organise recruitment workflows and identify workforce development needs. Human recruiters review the evidence and make every hiring decision.',
-  url: 'https://forgetalent.top',
-  email: 'michael@forgetalent.top',
+  url: 'https://forgetalent.site',
+  email: 'michael@forgetalent.site',
   team: [
     {name: 'Michael Adeyemi', role: 'Founder', initials: 'MA', bio: 'Michael founded ForgeTalent after watching strong candidates fall through keyword filters while recruiters drowned in CVs. Michael leads product, customers and every pilot, with a focus on skills-based, fair hiring.', focus: ['Product', 'Skills-based hiring', 'Customer pilots']},
     {name: "Kemi Oladipo", role: "Co-founder", initials: "KO", bio: "Kemi leads customer success at ForgeTalent: onboarding recruitment agencies and HR teams, shaping structured, skills-based hiring workflows and turning recruiter feedback into product changes.", focus: ["Talent acquisition", "Pilot onboarding", "Fair hiring practice"]},

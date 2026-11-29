@@ -37,5 +37,5 @@ test('pipeline moves need a reason and the right role; blind review is the defau
 
 test('founder and contact', () => {
   assert.equal(site.team[0].name, 'Michael Adeyemi');
-  assert.equal(site.email, 'michael@forgetalent.top');
+  assert.equal(site.email, 'michael@forgetalent.site');
 });
